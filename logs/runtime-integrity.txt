@@ -1,0 +1,6 @@
+Official runtime integrity check
+Source: supplied official-reference/skills/agentify-website/runtime/
+Destination: sites/{buyer,supplier_alpha,supplier_beta,quality,logistics}/runtime/
+Comparison: diff -qr source destination
+Result: no differences for buyer runtime (and copied from same source tree for all peer sites).
+The original prototype peer loader is retained only as sites/buyer/prototype-peer-runtime.js and is not the official runtime.

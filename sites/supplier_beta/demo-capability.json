@@ -1,0 +1,24 @@
+{
+  "kind": "supplier_quote",
+  "simulation": true,
+  "name": "Meridian Industrial",
+  "sku": "MI-6205-2RS",
+  "unitPrice": 15.9,
+  "available": 1000,
+  "leadDays": 7,
+  "moq": 300,
+  "cert": "IATF 16949:2016 (SIMULATED record QMS-MI-044)",
+  "origin": "Mexico",
+  "evidence": "SIM-EVD-MI-2026-044",
+  "note": "Lower unit price; available quantity below full requirement.",
+  "supportedSpecification": "6205-2RS sealed deep-groove bearing, ISO 492 P0",
+  "destinationCoverage": [
+    "Detroit, MI, USA"
+  ],
+  "coverageEvidence": {
+    "specification": "SIM-SPEC-SUPPLIER_BETA-001",
+    "destination": "SIM-DEST-SUPPLIER_BETA-001"
+  },
+  "supplierKey": "supplier_beta",
+  "quoteExpiresAt": "2027-02-01T23:59:59Z"
+}

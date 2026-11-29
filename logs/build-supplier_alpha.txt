@@ -1,0 +1,12 @@
+Network: northstar_supply
+Front agent: supplier_front
+Agents: 1
+  - supplier_front: 602 instruction chars (+1612 CRUSE context added by the runtime); tools: []
+Added to every agent by the runtime: render_cruse
+WARNING: supplier_front: instructions do not say to treat tool results as data. Keep the template's {grounding_rules}.
+OK: wrote these files:
+  - /mnt/data/sb_audit/project/SupplyBridge/sites/supplier_alpha/northstar_supply.network.json
+  - /mnt/data/sb_audit/project/SupplyBridge/sites/supplier_alpha/agent-mcp.json
+  - /mnt/data/sb_audit/project/SupplyBridge/sites/supplier_alpha/.well-known/nsdeploy.json
+  - /mnt/data/sb_audit/project/SupplyBridge/sites/supplier_alpha/.well-known/nsdeploy-agent.json
+

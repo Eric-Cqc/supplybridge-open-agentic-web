@@ -1,0 +1,24 @@
+{
+  "kind": "supplier_quote",
+  "simulation": true,
+  "name": "Northstar Components",
+  "sku": "NS-6205-2RS",
+  "unitPrice": 16.8,
+  "available": 1500,
+  "leadDays": 2,
+  "moq": 500,
+  "cert": "ISO 9001:2015 (SIMULATED record QMS-NS-118)",
+  "origin": "United States",
+  "evidence": "SIM-EVD-NS-2026-118",
+  "note": "Domestic stock; batch traceability record simulated.",
+  "supportedSpecification": "6205-2RS sealed deep-groove bearing, ISO 492 P0",
+  "destinationCoverage": [
+    "Detroit, MI, USA"
+  ],
+  "coverageEvidence": {
+    "specification": "SIM-SPEC-SUPPLIER_ALPHA-001",
+    "destination": "SIM-DEST-SUPPLIER_ALPHA-001"
+  },
+  "supplierKey": "supplier_alpha",
+  "quoteExpiresAt": "2027-02-01T23:59:59Z"
+}

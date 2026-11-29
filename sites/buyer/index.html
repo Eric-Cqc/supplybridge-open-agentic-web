@@ -1,0 +1,58 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>SupplyBridge — Procurement Recovery</title><link rel="stylesheet" href="./shared/app.css"></head>
+<body data-site="buyer">
+<div class="shell">
+  <aside class="sidebar">
+    <div class="brand"><div class="brandmark">S</div><div><b>SupplyBridge</b><small>OPEN PROCUREMENT NETWORK</small></div></div>
+    <div class="side-label">WORKSPACE</div>
+    <div class="nav active">◈ &nbsp; Disruption desk</div><div class="nav">▤ &nbsp; Supplier network</div><div class="nav">⌁ &nbsp; Evidence ledger</div>
+    <div class="sidebar-foot"><span class="dot"></span> Local demo environment<br><small>All parties & transactions simulated</small></div>
+  </aside>
+  <main class="main">
+    <header class="topbar"><div><span class="eyebrow">SUPPLY CONTINUITY / INCIDENT 042</span><h1>Procurement recovery desk</h1></div><div class="top-actions"><span class="pill neutral">● SIMULATION MODE</span><span class="avatar">AC</span></div></header>
+    <section class="incident">
+      <div class="incident-icon">!</div><div class="incident-copy"><b>Supply interruption detected</b><p>Primary bearing supplier missed its committed shipment. Find a qualified replacement without breaching the production recovery window.</p></div>
+      <div class="incident-meta"><small>RESPONSE WINDOW</small><strong>72 hours</strong></div>
+    </section>
+    <section class="grid-two">
+      <div class="panel requirements">
+        <div class="panel-head"><div><span class="eyebrow">01 / BUYER MANDATE</span><h2>Recovery requirements</h2></div><span class="tag">Hard constraints</span></div>
+        <div class="fields">
+          <label>Component / specification<input id="spec" value="6205-2RS sealed deep-groove bearing, ISO 492 P0"></label>
+          <div class="field-row"><label>Required quantity<input id="qty" type="number" value="1200" min="1"></label><label>Max unit price (USD)<input id="budget" type="number" value="18.50" step=".01"></label></div>
+          <div class="field-row"><label>Required by<input id="due" type="date" value="2026-12-04"></label><label>Delivery location<input id="destination" value="Detroit, MI, USA"></label></div>
+        </div>
+        <button class="primary" id="sourceBtn">Discover and request offers <span>→</span></button>
+        <p class="micro">Read-only discovery first. External peer origins are shown for approval before contact.</p>
+      </div>
+      <div class="panel network-panel">
+        <div class="panel-head"><div><span class="eyebrow">02 / OPEN AGENTIC WEB</span><h2>Connected specialists</h2></div><span class="tag green">4 peers published</span></div>
+        <div class="peer-list" id="peerList">
+          <div class="peer"><div class="peer-icon blue">N</div><div><b>Northstar Components</b><small>Supplier / inventory & quote</small></div><span class="peer-status">PUBLISHED</span></div>
+          <div class="peer"><div class="peer-icon violet">M</div><div><b>Meridian Industrial</b><small>Supplier / alternate source</small></div><span class="peer-status">PUBLISHED</span></div>
+          <div class="peer"><div class="peer-icon amber">V</div><div><b>Verity Quality Services</b><small>Quality / inspection evidence</small></div><span class="peer-status">PUBLISHED</span></div>
+          <div class="peer"><div class="peer-icon teal">R</div><div><b>RouteCraft Freight</b><small>Logistics / lane & ETA</small></div><span class="peer-status">PUBLISHED</span></div>
+        </div>
+        <p class="micro"><a href="./agent-manifest.json">agent-manifest.json</a> · <a href="./buyer_procurement.network.json">buyer_procurement.network.json</a></p>
+        <div class="network-foot"><span>Browser-local orchestration</span><span>BYOK-ready interface · deterministic demo mode</span></div>
+      </div>
+    </section>
+    <section class="panel results-panel">
+      <div class="panel-head"><div><span class="eyebrow">03 / SOURCING RESULTS</span><h2>Comparable recovery options</h2></div><div class="result-state" id="resultState">Awaiting buyer approval</div></div>
+      <div id="emptyState" class="empty"><div class="empty-mark">⌁</div><b>No supplier data requested yet</b><p>Start discovery to review each peer origin and approve contact.</p></div>
+      <div id="results" hidden>
+        <div class="summary-strip" id="summaryStrip"></div>
+        <div class="table-wrap"><table><thead><tr><th>SUPPLIER / EVIDENCE</th><th>UNIT PRICE</th><th>AVAILABLE</th><th>LEAD TIME</th><th>LANDED EST.</th><th>CONSTRAINT FIT</th></tr></thead><tbody id="offerRows"></tbody></table></div>
+        <div class="support-grid"><div><h3>Quality evidence</h3><div id="qualityCard"></div></div><div><h3>Logistics options</h3><div id="logisticsCard"></div></div></div>
+        <div class="decision"><div><b>Recommended next step</b><p id="recommendation">Review constraints and evidence before preparing a purchase intent.</p></div><button id="prepareBtn" class="secondary">Prepare demo purchase intent</button></div>
+      </div>
+    </section>
+    <section class="panel audit-panel"><div class="panel-head"><div><span class="eyebrow">04 / EXECUTION TRACE</span><h2>Consent & evidence ledger</h2></div><span class="tag">Local session</span></div><ol id="trace" class="trace"><li><span class="trace-dot"></span><div><b>Buyer network loaded</b><small>Only local static artifacts read. No peer contacted.</small></div><time>READY</time></li></ol></section>
+    <footer>SUPPLYBRIDGE DEMO · NO REAL MERCHANTS · NO REAL INVENTORY · NO PAYMENT OR PURCHASE</footer>
+  </main>
+</div>
+<div class="modal-backdrop" id="consentModal" hidden><div class="modal"><div class="modal-kicker">EXTERNAL ORIGIN APPROVAL</div><h2>Allow peer network contact?</h2><p id="consentText">The buyer runtime is requesting permission to fetch a published peer network.</p><div class="consent-origin" id="consentOrigin"></div><p class="micro">The peer's public manifest and network definition will be fetched into this browser. No credentials or private buyer context are sent. All peer results are simulated.</p><div class="modal-actions"><button class="secondary" id="denyBtn">Deny contact</button><button class="primary" id="allowBtn">Approve this contact</button></div></div></div>
+<div class="modal-backdrop" id="writeModal" hidden><div class="modal"><div class="modal-kicker">WRITE ACTION · SIMULATION ONLY</div><h2>Confirm demo purchase intent</h2><p>Review the exact proposal. This creates only a local demo record; it does not contact a merchant, place an order, reserve stock, or transfer money.</p><div id="writeDetails" class="write-details"></div><div class="modal-actions"><button class="secondary" id="cancelWrite">Cancel</button><button class="primary" id="confirmWrite">Confirm local demo intent</button></div></div></div>
+<script type="module" src="./app.js"></script>
+<link rel="stylesheet" href="./assistant.css"><section id="assistant" class="assistant" aria-labelledby="assistant-heading"><h2 id="assistant-heading">Ask the SupplyBridge coordinator</h2><p>The assistant can read already-visible simulated results after you approve discovery, or ask published peer agents about their roles. No real supplier or offer is connected.</p><p class="assistant-note">Your messages and any results you ask the assistant to read are sent to the LLM provider you choose. Do not enter confidential buyer data. Peer contacts require your approval. No order or payment can be made.</p><p id="assistant-status" role="status">Loading official browser runtime…</p><div id="agent-app"><div data-ns-slot="header"></div><div class="assistant-panels"><div data-ns-slot="chat"></div><div data-ns-slot="agents"></div></div><div data-ns-slot="settings"></div></div></section><script type="module" src="./site.js"></script></body></html>

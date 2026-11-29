@@ -1,0 +1,18 @@
+{
+  "protocol": "nsdeploy-link/v1",
+  "exports": [
+    {
+      "network": "northstar_supply",
+      "front_man": "supplier_front",
+      "aliases": [
+        "northstar_supply",
+        "supplier_front"
+      ],
+      "url": "northstar_supply"
+    }
+  ],
+  "imports": [],
+  "link_updates": {
+    "mode": "browser-local"
+  }
+}

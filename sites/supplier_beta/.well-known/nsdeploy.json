@@ -1,0 +1,18 @@
+{
+  "protocol": "nsdeploy-link/v1",
+  "exports": [
+    {
+      "network": "meridian_supply",
+      "front_man": "supplier_front",
+      "aliases": [
+        "meridian_supply",
+        "supplier_front"
+      ],
+      "url": "meridian_supply"
+    }
+  ],
+  "imports": [],
+  "link_updates": {
+    "mode": "browser-local"
+  }
+}

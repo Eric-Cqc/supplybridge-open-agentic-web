@@ -1,0 +1,10 @@
+Reported counterexample fixed:
+- Unrelated silicon wafers fails specification gate.
+- London UK fails supplier, QA and route destination coverage gates when only Detroit is evidenced.
+- Missing specification/destination/route evidence fails closed.
+- Quantity gates include supplier stock, MOQ and quality capacity.
+- Delivery gate includes supplier lead, freight transit and QA slot.
+- Input edits invalidate visible results and pending local intent.
+- Async responses are revision/fingerprint guarded and stale responses are discarded.
+- Regression tests: 12 constraint tests; 6 runtime tests; 6 protocol artifact tests passed.
+- Browser interaction remains skipped in this execution environment; rerun scripts/test_browser.py locally.

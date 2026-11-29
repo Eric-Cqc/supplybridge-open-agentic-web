@@ -1,0 +1,7 @@
+{
+  "protocol": "nsdeploy-agent-mcp/v1",
+  "network": "buyer_procurement",
+  "front_man": "procurement_coordinator",
+  "available": false,
+  "reason": "Static bundle; no MCP facade."
+}

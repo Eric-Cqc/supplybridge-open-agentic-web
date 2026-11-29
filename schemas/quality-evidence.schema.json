@@ -1,0 +1,39 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "SimulatedQualityCapacity",
+  "type": "object",
+  "properties": {
+    "kind": {
+      "const": "quality_capacity"
+    },
+    "simulation": {
+      "const": true
+    },
+    "name": {
+      "type": "string"
+    },
+    "scope": {
+      "type": "string"
+    },
+    "capacity": {
+      "type": "integer",
+      "minimum": 0
+    },
+    "slotDays": {
+      "type": "integer",
+      "minimum": 0
+    },
+    "evidence": {
+      "type": "string"
+    }
+  },
+  "required": [
+    "kind",
+    "simulation",
+    "name",
+    "scope",
+    "capacity",
+    "slotDays",
+    "evidence"
+  ]
+}

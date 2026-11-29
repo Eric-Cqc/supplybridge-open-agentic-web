@@ -1,0 +1,12 @@
+Network: meridian_supply
+Front agent: supplier_front
+Agents: 1
+  - supplier_front: 601 instruction chars (+1612 CRUSE context added by the runtime); tools: []
+Added to every agent by the runtime: render_cruse
+WARNING: supplier_front: instructions do not say to treat tool results as data. Keep the template's {grounding_rules}.
+OK: wrote these files:
+  - /mnt/data/sb_audit/project/SupplyBridge/sites/supplier_beta/meridian_supply.network.json
+  - /mnt/data/sb_audit/project/SupplyBridge/sites/supplier_beta/agent-mcp.json
+  - /mnt/data/sb_audit/project/SupplyBridge/sites/supplier_beta/.well-known/nsdeploy.json
+  - /mnt/data/sb_audit/project/SupplyBridge/sites/supplier_beta/.well-known/nsdeploy-agent.json
+

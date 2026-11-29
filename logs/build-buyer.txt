@@ -1,0 +1,22 @@
+Network: buyer_procurement
+Front agent: procurement_coordinator
+Agents: 1
+  - procurement_coordinator: 1308 instruction chars (+1612 CRUSE context added by the runtime); tools: [http://127.0.0.1:8101/northstar_supply, http://127.0.0.1:8102/meridian_supply, http://127.0.0.1:8103/verity_quality, http://127.0.0.1:8104/routecraft_logistics]
+Added to every agent by the runtime: render_cruse
+Partner tools: northstar_supply -> http://127.0.0.1:8101/northstar_supply ("Northstar Components")
+  Before hosting: http://127.0.0.1:8101/northstar_supply works only on this machine. Put the partner's https network URL in tools and link_labels, and its origin in allowed_peers, then build again. The tool name comes from the URL's path, so change the "How to work" line if the build then warns about it.
+Partner tools: meridian_supply -> http://127.0.0.1:8102/meridian_supply ("Meridian Industrial")
+  Before hosting: http://127.0.0.1:8102/meridian_supply works only on this machine. Put the partner's https network URL in tools and link_labels, and its origin in allowed_peers, then build again. The tool name comes from the URL's path, so change the "How to work" line if the build then warns about it.
+Partner tools: verity_quality -> http://127.0.0.1:8103/verity_quality ("Verity Quality Services")
+  Before hosting: http://127.0.0.1:8103/verity_quality works only on this machine. Put the partner's https network URL in tools and link_labels, and its origin in allowed_peers, then build again. The tool name comes from the URL's path, so change the "How to work" line if the build then warns about it.
+Partner tools: routecraft_logistics -> http://127.0.0.1:8104/routecraft_logistics ("RouteCraft Freight")
+  Before hosting: http://127.0.0.1:8104/routecraft_logistics works only on this machine. Put the partner's https network URL in tools and link_labels, and its origin in allowed_peers, then build again. The tool name comes from the URL's path, so change the "How to work" line if the build then warns about it.
+WARNING: partner_rules differs from templates/network.hocon. Copy it unchanged, with website_<read_action> replaced by the read action that gives the partner's link.
+WARNING: procurement_coordinator: instructions do not say to treat tool results as data. Keep the template's {grounding_rules}.
+WARNING: procurement_coordinator: calls a partner, but its instructions lack {partner_rules}. Keep the template's partner rules.
+OK: wrote these files:
+  - /mnt/data/sb_audit/project/SupplyBridge/sites/buyer/buyer_procurement.network.json
+  - /mnt/data/sb_audit/project/SupplyBridge/sites/buyer/agent-mcp.json
+  - /mnt/data/sb_audit/project/SupplyBridge/sites/buyer/.well-known/nsdeploy.json
+  - /mnt/data/sb_audit/project/SupplyBridge/sites/buyer/.well-known/nsdeploy-agent.json
+

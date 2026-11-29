@@ -1,0 +1,11 @@
+{
+  "version": 1,
+  "networks": {
+    "buyer_procurement": {
+      "supplier_alpha": "http://127.0.0.1:8101/agents/northstar_supply",
+      "supplier_beta": "http://127.0.0.1:8102/agents/meridian_supply",
+      "quality": "http://127.0.0.1:8103/agents/verity_quality",
+      "logistics": "http://127.0.0.1:8104/agents/routecraft_logistics"
+    }
+  }
+}

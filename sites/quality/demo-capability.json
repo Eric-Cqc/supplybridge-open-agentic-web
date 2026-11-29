@@ -1,0 +1,20 @@
+{
+  "kind": "quality_capacity",
+  "simulation": true,
+  "name": "Verity Quality Services",
+  "scope": "Dimensional + visual inspection, AQL 1.0 sample plan",
+  "capacity": 1500,
+  "slotDays": 1,
+  "evidence": "SIM-QA-VER-220",
+  "status": "SIMULATED CAPACITY",
+  "supportedSpecifications": [
+    "6205-2RS sealed deep-groove bearing, ISO 492 P0"
+  ],
+  "destinationCoverage": [
+    "Detroit, MI, USA"
+  ],
+  "coverageEvidence": {
+    "specification": "SIM-QA-SPEC-001",
+    "destination": "SIM-QA-DEST-001"
+  }
+}

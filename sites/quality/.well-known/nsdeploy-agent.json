@@ -1,0 +1,7 @@
+{
+  "protocol": "nsdeploy-agent-mcp/v1",
+  "network": "verity_quality",
+  "front_man": "quality_front",
+  "available": false,
+  "reason": "Static demonstration bundle; no MCP facade."
+}

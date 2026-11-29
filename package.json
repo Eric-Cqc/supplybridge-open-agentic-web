@@ -1,0 +1,20 @@
+{
+  "name": "supplybridge-open-agentic-procurement",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "test:runtime": "node --test tests/runtime.test.mjs",
+    "test:artifacts": "python scripts/test_protocol.py",
+    "test:browser": "python scripts/test_browser_runtime.py",
+    "test:constraints": "node --test tests/constraint-engine.test.mjs",
+    "test:all": "node --test tests/*.test.mjs && python3 scripts/test_protocol.py && python3 -m unittest tests/test_site_config.py tests/test_browser_preflight.py",
+    "test:official-runtime": "node --test vendor/official-reference/tests/skills/agentify-website/runtime/*.test.mjs",
+    "test:official-build": "node --test vendor/official-reference/tests/skills/agentify-website/scripts/build_network.test.mjs vendor/official-reference/tests/skills/agentify-website/scripts/check_partner.test.mjs vendor/official-reference/tests/skills/agentify-website/scripts/serve_site.test.mjs",
+    "test:action-protocol": "node --test tests/action-protocol.test.mjs",
+    "test:browser-runtime": "python scripts/test_browser_runtime.py"
+  },
+  "engines": {
+    "node": ">=22"
+  }
+}

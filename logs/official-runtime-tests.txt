@@ -1,0 +1,439 @@
+TAP version 13
+# Subtest: a discovered form is filled inside the parsed page, not the live one
+ok 1 - a discovered form is filled inside the parsed page, not the live one
+  ---
+  duration_ms: 44.077058
+  type: 'test'
+  ...
+# Subtest: a visitor's model is used by every agent on both sites
+ok 2 - a visitor's model is used by every agent on both sites
+  ---
+  duration_ms: 50.511235
+  type: 'test'
+  ...
+# Subtest: with no visitor model, a partner runs on the caller's front-agent model
+ok 3 - with no visitor model, a partner runs on the caller's front-agent model
+  ---
+  duration_ms: 6.944233
+  type: 'test'
+  ...
+# Subtest: a model set only on the caller's front agent is passed to the partner
+ok 4 - a model set only on the caller's front agent is passed to the partner
+  ---
+  duration_ms: 4.153784
+  type: 'test'
+  ...
+# Subtest: a partner stops at the caller's step limit, and the caller's agents keep theirs
+ok 5 - a partner stops at the caller's step limit, and the caller's agents keep theirs
+  ---
+  duration_ms: 12.453033
+  type: 'test'
+  ...
+# Subtest: a partner stops at a lower limit set on the caller's front agent
+ok 6 - a partner stops at a lower limit set on the caller's front agent
+  ---
+  duration_ms: 4.242403
+  type: 'test'
+  ...
+# Subtest: with no key, the publisher-funded router is chosen and not called a mock
+ok 7 - with no key, the publisher-funded router is chosen and not called a mock
+  ---
+  duration_ms: 0.285347
+  type: 'test'
+  ...
+# Subtest: a visitor's own key goes to byok_router, never to the publisher-funded router
+ok 8 - a visitor's own key goes to byok_router, never to the publisher-funded router
+  ---
+  duration_ms: 0.151693
+  type: 'test'
+  ...
+# Subtest: only the manifest makes a router publisher-funded
+ok 9 - only the manifest makes a router publisher-funded
+  ---
+  duration_ms: 0.246515
+  type: 'test'
+  ...
+# Subtest: a partner network runs on the caller's publisher-funded router
+ok 10 - a partner network runs on the caller's publisher-funded router
+  ---
+  duration_ms: 0.218838
+  type: 'test'
+  ...
+# Subtest: the panel's key check matches only the publisher-funded router
+ok 11 - the panel's key check matches only the publisher-funded router
+  ---
+  duration_ms: 0.383733
+  type: 'test'
+  ...
+# Subtest: a plain Enter sends the message
+ok 12 - a plain Enter sends the message
+  ---
+  duration_ms: 0.702792
+  type: 'test'
+  ...
+# Subtest: an Enter while an input method composes does not send
+ok 13 - an Enter while an input method composes does not send
+  ---
+  duration_ms: 0.157838
+  type: 'test'
+  ...
+# Subtest: Safari's confirming Enter, keyCode 229, does not send
+ok 14 - Safari's confirming Enter, keyCode 229, does not send
+  ---
+  duration_ms: 1.147582
+  type: 'test'
+  ...
+# Subtest: other keys do not send
+ok 15 - other keys do not send
+  ---
+  duration_ms: 0.664317
+  type: 'test'
+  ...
+# Subtest: a known provider shows by name with the key's ending
+ok 16 - a known provider shows by name with the key's ending
+  ---
+  duration_ms: 1.192686
+  type: 'test'
+  ...
+# Subtest: every listed provider shows by name
+ok 17 - every listed provider shows by name
+  ---
+  duration_ms: 0.34815
+  type: 'test'
+  ...
+# Subtest: another Provider URL shows as its host
+ok 18 - another Provider URL shows as its host
+  ---
+  duration_ms: 0.226371
+  type: 'test'
+  ...
+# Subtest: the site's model is named when the visitor picked none
+ok 19 - the site's model is named when the visitor picked none
+  ---
+  duration_ms: 0.296309
+  type: 'test'
+  ...
+# Subtest: a key passed on by this site shows as via this site
+ok 20 - a key passed on by this site shows as via this site
+  ---
+  duration_ms: 0.220344
+  type: 'test'
+  ...
+# Subtest: no key and the mock router get their own line
+ok 21 - no key and the mock router get their own line
+  ---
+  duration_ms: 0.143529
+  type: 'test'
+  ...
+# Subtest: a short key is not shown
+ok 22 - a short key is not shown
+  ---
+  duration_ms: 0.193199
+  type: 'test'
+  ...
+# Subtest: a publisher-funded router says the site pays
+ok 23 - a publisher-funded router says the site pays
+  ---
+  duration_ms: 0.096792
+  type: 'test'
+  ...
+# Subtest: Gemini's two calls in one step stay two calls, and the first keeps its signature
+ok 24 - Gemini's two calls in one step stay two calls, and the first keeps its signature
+  ---
+  duration_ms: 24.895137
+  type: 'test'
+  ...
+# Subtest: the next request sends the signature back on the call it came with
+ok 25 - the next request sends the signature back on the call it came with
+  ---
+  duration_ms: 1.146571
+  type: 'test'
+  ...
+# Subtest: numbered pieces of two calls are joined as before
+ok 26 - numbered pieces of two calls are joined as before
+  ---
+  duration_ms: 0.684634
+  type: 'test'
+  ...
+# Subtest: with no index, a piece with no id joins the call before it
+ok 27 - with no index, a piece with no id joins the call before it
+  ---
+  duration_ms: 0.797003
+  type: 'test'
+  ...
+# Subtest: a publisher-funded client sends no key
+ok 28 - a publisher-funded client sends no key
+  ---
+  duration_ms: 0.798708
+  type: 'test'
+  ...
+# Subtest: a plain router with no key stops before any request
+ok 29 - a plain router with no key stops before any request
+  ---
+  duration_ms: 0.363728
+  type: 'test'
+  ...
+# Subtest: a publisher-funded refusal is shown as written and keeps its status
+ok 30 - a publisher-funded refusal is shown as written and keeps its status
+  ---
+  duration_ms: 1.162759
+  type: 'test'
+  ...
+# Subtest: start() sends an S256 challenge, a state and the key label
+ok 31 - start() sends an S256 challenge, a state and the key label
+  ---
+  duration_ms: 5.746862
+  type: 'test'
+  ...
+# Subtest: a finished sign-in clears the address, saves the key and uses it
+ok 32 - a finished sign-in clears the address, saves the key and uses it
+  ---
+  duration_ms: 24.399552
+  type: 'test'
+  ...
+# Subtest: a reply with the wrong state is refused
+ok 33 - a reply with the wrong state is refused
+  ---
+  duration_ms: 1.357769
+  type: 'test'
+  ...
+# Subtest: a code OpenRouter refuses saves nothing
+ok 34 - a code OpenRouter refuses saves nothing
+  ---
+  duration_ms: 1.855694
+  type: 'test'
+  ...
+# Subtest: a code older than 10 minutes is refused
+ok 35 - a code older than 10 minutes is refused
+  ---
+  duration_ms: 1.12607
+  type: 'test'
+  ...
+# Subtest: an unanswered key exchange times out
+ok 36 - an unanswered key exchange times out
+  ---
+  duration_ms: 51.32645
+  type: 'test'
+  ...
+# Subtest: a page's own code parameter is left alone
+ok 37 - a page's own code parameter is left alone
+  ---
+  duration_ms: 0.333997
+  type: 'test'
+  ...
+# Subtest: coming back without a code cancels the sign-in
+ok 38 - coming back without a code cancels the sign-in
+  ---
+  duration_ms: 1.239189
+  type: 'test'
+  ...
+# Subtest: connecting again keeps one OpenRouter setup
+ok 39 - connecting again keeps one OpenRouter setup
+  ---
+  duration_ms: 3.900367
+  type: 'test'
+  ...
+# Subtest: the key settings link uses the key's SHA-256
+ok 40 - the key settings link uses the key's SHA-256
+  ---
+  duration_ms: 2.944736
+  type: 'test'
+  ...
+# Subtest: the Connect button needs its own secure tab
+ok 41 - the Connect button needs its own secure tab
+  ---
+  duration_ms: 0.264378
+  type: 'test'
+  ...
+# Subtest: start() sends the origin, an S256 challenge, a state and the suggested limits
+ok 42 - start() sends the origin, an S256 challenge, a state and the suggested limits
+  ---
+  duration_ms: 10.719513
+  type: 'test'
+  ...
+# Subtest: a finished sign-in clears the address, saves the key and uses it
+ok 43 - a finished sign-in clears the address, saves the key and uses it
+  ---
+  duration_ms: 34.547665
+  type: 'test'
+  ...
+# Subtest: an EU key is saved for the EU API
+ok 44 - an EU key is saved for the EU API
+  ---
+  duration_ms: 3.409659
+  type: 'test'
+  ...
+# Subtest: a reply with the wrong state is refused
+ok 45 - a reply with the wrong state is refused
+  ---
+  duration_ms: 6.173049
+  type: 'test'
+  ...
+# Subtest: a reply from another issuer is refused
+ok 46 - a reply from another issuer is refused
+  ---
+  duration_ms: 2.300025
+  type: 'test'
+  ...
+# Subtest: a code otari.ai refuses saves nothing
+ok 47 - a code otari.ai refuses saves nothing
+  ---
+  duration_ms: 9.28428
+  type: 'test'
+  ...
+# Subtest: cancelling on the consent screen saves nothing
+ok 48 - cancelling on the consent screen saves nothing
+  ---
+  duration_ms: 1.440203
+  type: 'test'
+  ...
+# Subtest: a page's own code parameter is left alone
+ok 49 - a page's own code parameter is left alone
+  ---
+  duration_ms: 0.291627
+  type: 'test'
+  ...
+# Subtest: connecting again keeps one Otari setup
+ok 50 - connecting again keeps one Otari setup
+  ---
+  duration_ms: 5.102652
+  type: 'test'
+  ...
+# Subtest: the Connect button needs its own secure tab
+ok 51 - the Connect button needs its own secure tab
+  ---
+  duration_ms: 0.731519
+  type: 'test'
+  ...
+# Subtest: a site on this computer's own address signs in
+ok 52 - a site on this computer's own address signs in
+  ---
+  duration_ms: 2.817221
+  type: 'test'
+  ...
+# Subtest: an unknown key saved in the panel never reaches the publisher-funded router
+not ok 53 - an unknown key saved in the panel never reaches the publisher-funded router
+  ---
+  duration_ms: 443.225127
+  type: 'test'
+  location: '/mnt/data/sb_audit/project/SupplyBridge/vendor/official-reference/tests/skills/agentify-website/runtime/panel.test.mjs:191:1'
+  failureType: 'testCodeFailure'
+  error: 'Chrome exited with code 1. See /tmp/panel-key-rx4uzW/chrome.log.'
+  code: 'ERR_TEST_FAILURE'
+  stack: |-
+    ChromeLauncher.start (file:///mnt/data/sb_audit/project/SupplyBridge/vendor/official-reference/tests/linking/chrome/chrome_launcher.mjs:119:15)
+    async TestContext.testUnknownKeyNeverReachesFundedRouter (file:///mnt/data/sb_audit/project/SupplyBridge/vendor/official-reference/tests/skills/agentify-website/runtime/panel.test.mjs:138:7)
+    async Test.run (node:internal/test_runner/test:1054:7)
+    async startSubtestAfterBootstrap (node:internal/test_runner/harness:296:3)
+  ...
+# Subtest: the visitor's own site gets its local-only actions as tools
+ok 54 - the visitor's own site gets its local-only actions as tools
+  ---
+  duration_ms: 5.567758
+  type: 'test'
+  ...
+# Subtest: a partner network gets only the actions its bridge shares and lists in agentTools
+ok 55 - a partner network gets only the actions its bridge shares and lists in agentTools
+  ---
+  duration_ms: 1.045432
+  type: 'test'
+  ...
+# Subtest: each refused action gets its reason
+ok 56 - each refused action gets its reason
+  ---
+  duration_ms: 1.264262
+  type: 'test'
+  ...
+# Subtest: a partner's calls are checked again when the model makes them
+ok 57 - a partner's calls are checked again when the model makes them
+  ---
+  duration_ms: 5.820406
+  type: 'test'
+  ...
+# Subtest: only the page's own irreversible actions ask the page's dialog
+ok 58 - only the page's own irreversible actions ask the page's dialog
+  ---
+  duration_ms: 0.701752
+  type: 'test'
+  ...
+# Subtest: the runtime's policy is agentify-website, created once, passing strings unchanged
+ok 59 - the runtime's policy is agentify-website, created once, passing strings unchanged
+  ---
+  duration_ms: 9.533891
+  type: 'test'
+  ...
+# Subtest: without Trusted Types the strings stay strings
+ok 60 - without Trusted Types the strings stay strings
+  ---
+  duration_ms: 2.631672
+  type: 'test'
+  ...
+# Subtest: a page that does not allow the policy's name gets plain strings
+ok 61 - a page that does not allow the policy's name gets plain strings
+  ---
+  duration_ms: 4.140378
+  type: 'test'
+  ...
+# Subtest: every HTML write, HTML parse and worker start uses the policy, in the runtime, the templates and each example site
+ok 62 - every HTML write, HTML parse and worker start uses the policy, in the runtime, the templates and each example site
+  ---
+  duration_ms: 178.654009
+  type: 'test'
+  ...
+# Subtest: each example has the skill's trusted-types.js
+ok 63 - each example has the skill's trusted-types.js
+  ---
+  duration_ms: 2.160702
+  type: 'test'
+  ...
+# Subtest: a hosted Otari key fills in hosted Otari, the first provider
+ok 64 - a hosted Otari key fills in hosted Otari, the first provider
+  ---
+  duration_ms: 1.235457
+  type: 'test'
+  ...
+# Subtest: an Otari EU key fills in the EU gateway
+ok 65 - an Otari EU key fills in the EU gateway
+  ---
+  duration_ms: 0.399715
+  type: 'test'
+  ...
+# Subtest: the panel shows one Otari button
+ok 66 - the panel shows one Otari button
+  ---
+  duration_ms: 1.04815
+  type: 'test'
+  ...
+# Subtest: a self-hosted Otari key matches no provider
+ok 67 - a self-hosted Otari key matches no provider
+  ---
+  duration_ms: 0.18334
+  type: 'test'
+  ...
+# Subtest: a Google AI Studio key fills in Gemini under the name Google's model list uses
+ok 68 - a Google AI Studio key fills in Gemini under the name Google's model list uses
+  ---
+  duration_ms: 0.345486
+  type: 'test'
+  ...
+# Subtest: an OpenRouter key fills in OpenRouter
+ok 69 - an OpenRouter key fills in OpenRouter
+  ---
+  duration_ms: 0.16335
+  type: 'test'
+  ...
+# Subtest: the other providers still match their keys
+ok 70 - the other providers still match their keys
+  ---
+  duration_ms: 0.405291
+  type: 'test'
+  ...
+1..70
+# tests 70
+# suites 0
+# pass 69
+# fail 1
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 810.692547

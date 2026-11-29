@@ -1,0 +1,18 @@
+{
+  "protocol": "nsdeploy-link/v1",
+  "exports": [
+    {
+      "network": "verity_quality",
+      "front_man": "quality_front",
+      "aliases": [
+        "verity_quality",
+        "quality_front"
+      ],
+      "url": "verity_quality"
+    }
+  ],
+  "imports": [],
+  "link_updates": {
+    "mode": "browser-local"
+  }
+}

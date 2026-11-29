@@ -1,0 +1,39 @@
+{
+  "kind": "freight_routes",
+  "simulation": true,
+  "name": "RouteCraft Freight",
+  "northstar": {
+    "days": 1,
+    "rate": 1150,
+    "lane": "Detroit domestic expedited"
+  },
+  "meridian": {
+    "days": 2,
+    "rate": 1380,
+    "lane": "Monterrey \u2192 Detroit cross-border"
+  },
+  "evidence": "SIM-LOG-RC-882",
+  "status": "SIMULATED LANE",
+  "destinationCoverage": [
+    "Detroit, MI, USA"
+  ],
+  "bySupplier": {
+    "supplier_alpha": {
+      "days": 1,
+      "rate": 1150,
+      "lane": "Detroit domestic expedited",
+      "destination": "Detroit, MI, USA",
+      "coverageEvidence": "SIM-LOG-DEST-NS-001"
+    },
+    "supplier_beta": {
+      "days": 2,
+      "rate": 1380,
+      "lane": "Monterrey \u2192 Detroit cross-border",
+      "destination": "Detroit, MI, USA",
+      "coverageEvidence": "SIM-LOG-DEST-MI-001"
+    }
+  },
+  "coverageEvidence": {
+    "destination": "SIM-LOG-DEST-001"
+  }
+}

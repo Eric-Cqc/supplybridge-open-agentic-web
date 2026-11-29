@@ -1,0 +1,59 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "SimulatedSupplierOffer",
+  "type": "object",
+  "additionalProperties": true,
+  "properties": {
+    "kind": {
+      "const": "supplier_quote"
+    },
+    "simulation": {
+      "const": true
+    },
+    "name": {
+      "type": "string"
+    },
+    "sku": {
+      "type": "string"
+    },
+    "unitPrice": {
+      "type": "number",
+      "minimum": 0
+    },
+    "available": {
+      "type": "integer",
+      "minimum": 0
+    },
+    "leadDays": {
+      "type": "integer",
+      "minimum": 0
+    },
+    "moq": {
+      "type": "integer",
+      "minimum": 1
+    },
+    "cert": {
+      "type": "string"
+    },
+    "evidence": {
+      "type": "string"
+    },
+    "quoteExpiresAt": {
+      "type": "string",
+      "format": "date-time"
+    }
+  },
+  "required": [
+    "kind",
+    "simulation",
+    "name",
+    "sku",
+    "unitPrice",
+    "available",
+    "leadDays",
+    "moq",
+    "cert",
+    "evidence",
+    "quoteExpiresAt"
+  ]
+}

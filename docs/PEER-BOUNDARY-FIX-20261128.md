@@ -1,0 +1,7 @@
+# Synthetic peer boundary review — 2026-11-28
+
+This is a local prototype hardening change, not a complete security audit or validation of the official nsDeploy runtime. Before the fix, the custom fixture loader followed HTTP redirects before checking the final URL, and a peer manifest could reference a network file on a different origin. Either could contact a destination the user had not approved. The loader now rejects an initial URL outside the approved origin and configures fetch to fail on all redirects, including same-origin ones. A real local two-server test confirms the unapproved redirect target receives no request. Network access to an approved origin can still expose ordinary browser request metadata.
+
+The simulated quality and logistics cards and the local intent preview also interpolated peer-provided or user-entered text into HTML. These fields are now escaped before insertion. The unit test checks representative markup and quote characters; this is not a browser-level exploit replay or a general proof that every UI/runtime surface is safe.
+
+Local `npm run test:all` passed 29 Node tests, 6 protocol tests and 5 Python tests. The official runtime's independent consent, redirect, rendering, and model behavior were not investigated by this change. No real supplier, model inference, public deployment, commercial transaction or submission was tested. The program is still NOT READY for competition submission.

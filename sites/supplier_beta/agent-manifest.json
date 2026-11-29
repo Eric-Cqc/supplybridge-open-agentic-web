@@ -1,0 +1,72 @@
+{
+  "brand": "Meridian Industrial",
+  "networks": [
+    {
+      "name": "meridian_supply",
+      "front_man": "supplier_front",
+      "hocon": "./meridian_supply.network.json",
+      "description": "An alternate supplier peer for industrial bearing sourcing.",
+      "tags": [
+        "agentified-website",
+        "supply-chain"
+      ],
+      "sample_queries": [
+        "What can this peer contribute to a simulated sourcing exercise?",
+        "Can you confirm whether your information represents a real offer?",
+        "What evidence is unavailable?"
+      ]
+    }
+  ],
+  "llm_router": {
+    "base_url": "https://api.otari.ai/api/v1",
+    "mock": false,
+    "byok_router": "https://api.otari.ai/api/v1"
+  },
+  "allowed_peers": [],
+  "peer_policy": {
+    "mode": "closed",
+    "deny_origins": [],
+    "note": "This peer does not contact third-party origins."
+  },
+  "agent_mcp": {
+    "protocol": "nsdeploy-agent-mcp/v1",
+    "network": "meridian_supply",
+    "front_man": "supplier_front",
+    "available": false,
+    "reason": "Static demonstration bundle; no MCP facade."
+  },
+  "theme": {
+    "primary": "#2563eb"
+  },
+  "linking": {
+    "protocol": "nsdeploy-link/v1",
+    "exports": [
+      {
+        "network": "meridian_supply",
+        "front_man": "supplier_front",
+        "aliases": [
+          "meridian_supply",
+          "supplier_front"
+        ],
+        "url": "meridian_supply"
+      }
+    ],
+    "imports": [],
+    "link_updates": {
+      "mode": "browser-local"
+    }
+  },
+  "deployment": {
+    "mode": "static",
+    "self_contained_runtime": true,
+    "browser_mock": false,
+    "direct_byok": true,
+    "direct_mcp_requires_cors": true,
+    "public_mcp_facade": false
+  },
+  "supplybridge_build": {
+    "id": "sb-browser-runtime-fix-2026-11-28.1",
+    "spec_profile": "MVP Profile 0.2",
+    "reference_commit": "e4a8727"
+  }
+}

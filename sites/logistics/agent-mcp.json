@@ -1,0 +1,7 @@
+{
+  "protocol": "nsdeploy-agent-mcp/v1",
+  "network": "routecraft_logistics",
+  "front_man": "logistics_front",
+  "available": false,
+  "reason": "Static demonstration bundle; no MCP facade."
+}

@@ -1,0 +1,7 @@
+{
+  "protocol": "nsdeploy-agent-mcp/v1",
+  "network": "northstar_supply",
+  "front_man": "supplier_front",
+  "available": false,
+  "reason": "Static demonstration bundle; no MCP facade."
+}

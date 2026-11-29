@@ -1,0 +1,80 @@
+{
+  "brand": "SupplyBridge Buyer Desk",
+  "actions": {
+    "version": 1,
+    "module": "./site-actions.js",
+    "bridge": "./bridge/action-bridge.html",
+    "agentTools": ["read_demo_results"]
+  },
+  "networks": [
+    {
+      "name": "buyer_procurement",
+      "front_man": "procurement_coordinator",
+      "hocon": "./buyer_procurement.network.json",
+      "description": "Coordinate simulated sourcing across supplier, quality and logistics peer agents.",
+      "sample_queries": [
+        "Ask the supplier peers to explain their roles and whether they have live inventory",
+        "Ask the quality peer what it can verify",
+        "Ask the logistics peer whether it has a live carrier connection",
+        "Can you place a real purchase order?"
+      ]
+    }
+  ],
+  "llm_router": {
+    "base_url": "https://api.otari.ai/api/v1",
+    "mock": false,
+    "byok_router": "https://api.otari.ai/api/v1"
+  },
+  "allowed_peers": [
+    "http://127.0.0.1:8101",
+    "http://127.0.0.1:8102",
+    "http://127.0.0.1:8103",
+    "http://127.0.0.1:8104"
+  ],
+  "peer_policy": {
+    "mode": "closed",
+    "deny_origins": [],
+    "note": "Only explicitly declared peers may be contacted after per-origin visitor consent."
+  },
+  "agent_mcp": {
+    "protocol": "nsdeploy-agent-mcp/v1",
+    "network": "buyer_procurement",
+    "front_man": "procurement_coordinator",
+    "available": false,
+    "reason": "Static bundle; no MCP facade."
+  },
+  "theme": {
+    "primary": "#2563eb"
+  },
+  "linking": {
+    "protocol": "nsdeploy-link/v1",
+    "exports": [
+      {
+        "network": "buyer_procurement",
+        "front_man": "procurement_coordinator",
+        "aliases": [
+          "buyer_procurement",
+          "procurement_coordinator"
+        ],
+        "url": "buyer_procurement"
+      }
+    ],
+    "imports": [],
+    "link_updates": {
+      "mode": "browser-local"
+    }
+  },
+  "deployment": {
+    "mode": "static",
+    "self_contained_runtime": true,
+    "browser_mock": false,
+    "direct_byok": true,
+    "direct_mcp_requires_cors": true,
+    "public_mcp_facade": false
+  },
+  "supplybridge_build": {
+    "id": "sb-browser-runtime-fix-2026-11-28.1",
+    "spec_profile": "MVP Profile 0.2",
+    "reference_commit": "e4a8727"
+  }
+}

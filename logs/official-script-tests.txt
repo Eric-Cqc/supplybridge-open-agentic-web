@@ -1,0 +1,382 @@
+TAP version 13
+# Subtest: the clean fixture builds with no findings and passes --check
+ok 1 - the clean fixture builds with no findings and passes --check
+  ---
+  duration_ms: 250.279641
+  type: 'test'
+  ...
+# Subtest: the bridge page is the template and its manifest shares no actions
+ok 2 - the bridge page is the template and its manifest shares no actions
+  ---
+  duration_ms: 78.021932
+  type: 'test'
+  ...
+# Subtest: --check fails on an edited bridge manifest
+ok 3 - --check fails on an edited bridge manifest
+  ---
+  duration_ms: 229.394146
+  type: 'test'
+  ...
+# Subtest: --check fails on a missing bridge page
+ok 4 - --check fails on a missing bridge page
+  ---
+  duration_ms: 216.241419
+  type: 'test'
+  ...
+# Subtest: a manifest without actions gets no bridge
+ok 5 - a manifest without actions gets no bridge
+  ---
+  duration_ms: 104.297018
+  type: 'test'
+  ...
+# Subtest: actions without a bridge is an error
+ok 6 - actions without a bridge is an error
+  ---
+  duration_ms: 77.392014
+  type: 'test'
+  ...
+# Subtest: a bridge outside bridge/ is an error
+ok 7 - a bridge outside bridge/ is an error
+  ---
+  duration_ms: 72.164627
+  type: 'test'
+  ...
+# Subtest: a partner given as a path is an error
+ok 8 - a partner given as a path is an error
+  ---
+  duration_ms: 83.149048
+  type: 'test'
+  ...
+# Subtest: a partner URL must end in the network name
+ok 9 - a partner URL must end in the network name
+  ---
+  duration_ms: 285.58552
+  type: 'test'
+  ...
+# Subtest: http is an error except on localhost and 127.0.0.1, which get a note before hosting
+ok 10 - http is an error except on localhost and 127.0.0.1, which get a note before hosting
+  ---
+  duration_ms: 275.90536
+  type: 'test'
+  ...
+# Subtest: a partner origin missing from allowed_peers is an error
+ok 11 - a partner origin missing from allowed_peers is an error
+  ---
+  duration_ms: 65.151443
+  type: 'test'
+  ...
+# Subtest: an MCP origin missing from allowed_peers is an error
+ok 12 - an MCP origin missing from allowed_peers is an error
+  ---
+  duration_ms: 131.467867
+  type: 'test'
+  ...
+# Subtest: the open peer policy warns
+ok 13 - the open peer policy warns
+  ---
+  duration_ms: 68.205384
+  type: 'test'
+  ...
+# Subtest: a partner without a link label is an error
+ok 14 - a partner without a link label is an error
+  ---
+  duration_ms: 63.47744
+  type: 'test'
+  ...
+# Subtest: instructions that never name the partner tool warn
+ok 15 - instructions that never name the partner tool warn
+  ---
+  duration_ms: 68.195856
+  type: 'test'
+  ...
+# Subtest: a partner caller without partner rules warns
+ok 16 - a partner caller without partner rules warns
+  ---
+  duration_ms: 69.610931
+  type: 'test'
+  ...
+# Subtest: partner rules without a partner warn
+ok 17 - partner rules without a partner warn
+  ---
+  duration_ms: 67.88728
+  type: 'test'
+  ...
+# Subtest: link_slots warns
+ok 18 - link_slots warns
+  ---
+  duration_ms: 66.508427
+  type: 'test'
+  ...
+# Subtest: a non-empty linking.imports warns
+ok 19 - a non-empty linking.imports warns
+  ---
+  duration_ms: 65.202027
+  type: 'test'
+  ...
+# Subtest: an allowed_peers entry that is not an origin warns
+ok 20 - an allowed_peers entry that is not an origin warns
+  ---
+  duration_ms: 66.82877
+  type: 'test'
+  ...
+# Subtest: an unused allowed_peers origin warns
+ok 21 - an unused allowed_peers origin warns
+  ---
+  duration_ms: 68.578749
+  type: 'test'
+  ...
+# Subtest: old peer rules warn
+ok 22 - old peer rules warn
+  ---
+  duration_ms: 66.514685
+  type: 'test'
+  ...
+# Subtest: a bridge-actions.js in bridge/ is named in the bridge's manifest
+ok 23 - a bridge-actions.js in bridge/ is named in the bridge's manifest
+  ---
+  duration_ms: 135.367396
+  type: 'test'
+  ...
+# Subtest: partner rules that differ from the template warn
+ok 24 - partner rules that differ from the template warn
+  ---
+  duration_ms: 74.222833
+  type: 'test'
+  ...
+# Subtest: two partners that become one tool name are an error
+ok 25 - two partners that become one tool name are an error
+  ---
+  duration_ms: 65.548278
+  type: 'test'
+  ...
+# Subtest: a partner listed twice is an error
+ok 26 - a partner listed twice is an error
+  ---
+  duration_ms: 63.53791
+  type: 'test'
+  ...
+# Subtest: a partner named like the agent's own tool is an error, in either order
+ok 27 - a partner named like the agent's own tool is an error, in either order
+  ---
+  duration_ms: 130.417808
+  type: 'test'
+  ...
+# Subtest: a read action with a hyphen fills the partner rule with no warning
+ok 28 - a read action with a hyphen fills the partner rule with no warning
+  ---
+  duration_ms: 65.71294
+  type: 'test'
+  ...
+# Subtest: a CRLF checkout builds and passes --check with no findings
+ok 29 - a CRLF checkout builds and passes --check with no findings
+  ---
+  duration_ms: 138.191688
+  type: 'test'
+  ...
+# Subtest: a website tool that no instructions name builds with no warning
+ok 30 - a website tool that no instructions name builds with no warning
+  ---
+  duration_ms: 63.64182
+  type: 'test'
+  ...
+# Subtest: the instruction budget is 5,000 characters
+ok 31 - the instruction budget is 5,000 characters
+  ---
+  duration_ms: 275.414742
+  type: 'test'
+  ...
+# Subtest: a publisher-funded base_url used as byok_router is an error
+ok 32 - a publisher-funded base_url used as byok_router is an error
+  ---
+  duration_ms: 76.877248
+  type: 'test'
+  ...
+# Subtest: a publisher-funded router with its own byok_router builds clean
+ok 33 - a publisher-funded router with its own byok_router builds clean
+  ---
+  duration_ms: 74.280001
+  type: 'test'
+  ...
+# Subtest: a good partner passes and prints the lines to paste
+ok 34 - a good partner passes and prints the lines to paste
+  ---
+  duration_ms: 52.449175
+  type: 'test'
+  ...
+# Subtest: a manifest without CORS for the caller fails
+ok 35 - a manifest without CORS for the caller fails
+  ---
+  duration_ms: 43.42341
+  type: 'test'
+  ...
+# Subtest: a partner with actions but no bridge fails
+ok 36 - a partner with actions but no bridge fails
+  ---
+  duration_ms: 16.012304
+  type: 'test'
+  ...
+# Subtest: a wrong network name fails
+ok 37 - a wrong network name fails
+  ---
+  duration_ms: 4.601493
+  type: 'test'
+  ...
+# Subtest: X-Frame-Options and a narrow frame-ancestors fail
+ok 38 - X-Frame-Options and a narrow frame-ancestors fail
+  ---
+  duration_ms: 35.091521
+  type: 'test'
+  ...
+# Subtest: frame-ancestors sources match like a browser
+ok 39 - frame-ancestors sources match like a browser
+  ---
+  duration_ms: 0.624721
+  type: 'test'
+  ...
+# Subtest: a cross-origin redirect fails and a same-origin one warns
+ok 40 - a cross-origin redirect fails and a same-origin one warns
+  ---
+  duration_ms: 15.472215
+  type: 'test'
+  ...
+# Subtest: an MCP server on the partner's own origin is marked no consent card
+ok 41 - an MCP server on the partner's own origin is marked no consent card
+  ---
+  duration_ms: 11.785123
+  type: 'test'
+  ...
+# Subtest: a call back to the caller's origin is marked as skipped
+ok 42 - a call back to the caller's origin is marked as skipped
+  ---
+  duration_ms: 11.914995
+  type: 'test'
+  ...
+# Subtest: --origin equal to the partner's own origin warns
+ok 43 - --origin equal to the partner's own origin warns
+  ---
+  duration_ms: 13.490287
+  type: 'test'
+  ...
+# Subtest: a partner whose bridge shares nothing is reported, and the start of its instructions is printed
+ok 44 - a partner whose bridge shares nothing is reported, and the start of its instructions is printed
+  ---
+  duration_ms: 10.015332
+  type: 'test'
+  ...
+# Subtest: a check with no --origin prints the lines for a calling site
+ok 45 - a check with no --origin prints the lines for a calling site
+  ---
+  duration_ms: 7.13337
+  type: 'test'
+  ...
+# Subtest: link slots warn
+ok 46 - link slots warn
+  ---
+  duration_ms: 15.812096
+  type: 'test'
+  ...
+# Subtest: a links.json that callers cannot read only warns
+ok 47 - a links.json that callers cannot read only warns
+  ---
+  duration_ms: 10.599871
+  type: 'test'
+  ...
+# Subtest: a partner without actions needs no bridge
+ok 48 - a partner without actions needs no bridge
+  ---
+  duration_ms: 5.405577
+  type: 'test'
+  ...
+# Subtest: an https partner passes through a stand-in fetch
+ok 49 - an https partner passes through a stand-in fetch
+  ---
+  duration_ms: 2.767662
+  type: 'test'
+  ...
+# Subtest: the nsdeploy bridge layout passes
+ok 50 - the nsdeploy bridge layout passes
+  ---
+  duration_ms: 12.115912
+  type: 'test'
+  ...
+# Subtest: a bridge script without a JavaScript type fails
+ok 51 - a bridge script without a JavaScript type fails
+  ---
+  duration_ms: 8.785698
+  type: 'test'
+  ...
+# Subtest: a network that fails validation fails
+ok 52 - a network that fails validation fails
+  ---
+  duration_ms: 9.242451
+  type: 'test'
+  ...
+# Subtest: bad partner URLs fail before any fetch
+ok 53 - bad partner URLs fail before any fetch
+  ---
+  duration_ms: 3.929488
+  type: 'test'
+  ...
+# Subtest: a partner that is not running fails with that reason
+ok 54 - a partner that is not running fails with that reason
+  ---
+  duration_ms: 9.486722
+  type: 'test'
+  ...
+# Subtest: the built and served fixture passes as a command
+ok 55 - the built and served fixture passes as a command
+  ---
+  duration_ms: 488.791629
+  type: 'test'
+  ...
+# Subtest: only the public files get the CORS header
+ok 56 - only the public files get the CORS header
+  ---
+  duration_ms: 199.863097
+  type: 'test'
+  ...
+# Subtest: the sandbox worker gets its Content-Security-Policy
+ok 57 - the sandbox worker gets its Content-Security-Policy
+  ---
+  duration_ms: 179.332764
+  type: 'test'
+  ...
+# Subtest: nothing limits framing and nothing is cached
+ok 58 - nothing limits framing and nothing is cached
+  ---
+  duration_ms: 168.366149
+  type: 'test'
+  ...
+# Subtest: paths outside the site folder are refused
+ok 59 - paths outside the site folder are refused
+  ---
+  duration_ms: 151.66671
+  type: 'test'
+  ...
+# Subtest: files get the right content types
+ok 60 - files get the right content types
+  ---
+  duration_ms: 109.699292
+  type: 'test'
+  ...
+# Subtest: the log holds no header values
+ok 61 - the log holds no header values
+  ---
+  duration_ms: 90.497355
+  type: 'test'
+  ...
+# Subtest: --open-as changes only the printed URL
+ok 62 - --open-as changes only the printed URL
+  ---
+  duration_ms: 225.94132
+  type: 'test'
+  ...
+1..62
+# tests 62
+# suites 0
+# pass 62
+# fail 0
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 3787.019989

@@ -1,0 +1,10 @@
+{
+  "networks": [
+    {
+      "name": "buyer_procurement"
+    }
+  ],
+  "actions": {
+    "version": 1
+  }
+}

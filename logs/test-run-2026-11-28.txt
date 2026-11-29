@@ -1,0 +1,8 @@
+Final regression summary (2026-11-28)
+
+Project tests: `./scripts/test-all.sh` — 22 Node tests PASS, 6 Python protocol tests PASS, Python compile PASS, all five official build --check PASS.
+Official upstream tests: runtime suite 69/70 (one Chrome launch failure in browser-based key-panel test); build/partner/server suite 62/62 PASS.
+Official partner checks: four local peers PASS; manifest, network JSON and links.json all HTTP 200.
+Browser E2E: SKIPPED because Chromium navigation to 127.0.0.1 is blocked by execution environment (`ERR_BLOCKED_BY_ADMINISTRATOR`).
+No model key supplied; no real LLM inference. No real business API, external merchant contact, transaction, payment, public deployment or submission.
+See `docs/TEST-REPORT.md` and `logs/official-*.txt` for full logs.

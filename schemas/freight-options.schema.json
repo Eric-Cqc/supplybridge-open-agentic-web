@@ -1,0 +1,43 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "SimulatedFreightRoutes",
+  "type": "object",
+  "properties": {
+    "kind": {
+      "const": "freight_routes"
+    },
+    "simulation": {
+      "const": true
+    },
+    "name": {
+      "type": "string"
+    },
+    "northstar": {
+      "type": "object",
+      "required": [
+        "days",
+        "rate",
+        "lane"
+      ]
+    },
+    "meridian": {
+      "type": "object",
+      "required": [
+        "days",
+        "rate",
+        "lane"
+      ]
+    },
+    "evidence": {
+      "type": "string"
+    }
+  },
+  "required": [
+    "kind",
+    "simulation",
+    "name",
+    "northstar",
+    "meridian",
+    "evidence"
+  ]
+}

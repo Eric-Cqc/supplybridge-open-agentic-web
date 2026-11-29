@@ -1,0 +1,12 @@
+Network: routecraft_logistics
+Front agent: logistics_front
+Agents: 1
+  - logistics_front: 600 instruction chars (+1612 CRUSE context added by the runtime); tools: []
+Added to every agent by the runtime: render_cruse
+WARNING: logistics_front: instructions do not say to treat tool results as data. Keep the template's {grounding_rules}.
+OK: wrote these files:
+  - /mnt/data/sb_audit/project/SupplyBridge/sites/logistics/routecraft_logistics.network.json
+  - /mnt/data/sb_audit/project/SupplyBridge/sites/logistics/agent-mcp.json
+  - /mnt/data/sb_audit/project/SupplyBridge/sites/logistics/.well-known/nsdeploy.json
+  - /mnt/data/sb_audit/project/SupplyBridge/sites/logistics/.well-known/nsdeploy-agent.json
+

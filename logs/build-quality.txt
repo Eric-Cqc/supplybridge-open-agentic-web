@@ -1,0 +1,12 @@
+Network: verity_quality
+Front agent: quality_front
+Agents: 1
+  - quality_front: 605 instruction chars (+1612 CRUSE context added by the runtime); tools: []
+Added to every agent by the runtime: render_cruse
+WARNING: quality_front: instructions do not say to treat tool results as data. Keep the template's {grounding_rules}.
+OK: wrote these files:
+  - /mnt/data/sb_audit/project/SupplyBridge/sites/quality/verity_quality.network.json
+  - /mnt/data/sb_audit/project/SupplyBridge/sites/quality/agent-mcp.json
+  - /mnt/data/sb_audit/project/SupplyBridge/sites/quality/.well-known/nsdeploy.json
+  - /mnt/data/sb_audit/project/SupplyBridge/sites/quality/.well-known/nsdeploy-agent.json
+

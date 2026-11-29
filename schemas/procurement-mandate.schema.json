@@ -1,0 +1,35 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "ProcurementMandate",
+  "type": "object",
+  "additionalProperties": false,
+  "properties": {
+    "spec": {
+      "type": "string",
+      "minLength": 1
+    },
+    "quantity": {
+      "type": "integer",
+      "minimum": 1
+    },
+    "maxUnitPrice": {
+      "type": "number",
+      "exclusiveMinimum": 0
+    },
+    "requiredBy": {
+      "type": "string",
+      "format": "date"
+    },
+    "destination": {
+      "type": "string",
+      "minLength": 1
+    }
+  },
+  "required": [
+    "spec",
+    "quantity",
+    "maxUnitPrice",
+    "requiredBy",
+    "destination"
+  ]
+}
