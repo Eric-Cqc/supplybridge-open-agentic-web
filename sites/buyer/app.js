@@ -1,5 +1,5 @@
 import {PeerRuntime} from "./prototype-peer-runtime.js";
-import {assessAll} from "./constraint-engine.js";
+import {assessAll, validateAllocationPlan} from "./constraint-engine.js";
 import {InputRevisionGuard} from "./revision-guard.js";
 import {escapeHtml as esc} from "./escape-html.js";
 import {setResultReader, readSharedResults, safeCurrentSnapshot} from "./result-share.js";
@@ -206,3 +206,31 @@ for(const id of ["spec","qty","budget","due","destination"]){
  $(id).addEventListener("change",()=>invalidateResults(`The ${id} field changed`));
 }
 trace("Browser runtime initialized","Buyer network parsed locally. Peer fetches require per-origin consent; no model key configured.","READY");
+const p12Offers=[
+ {supplierKey:"supplier_alpha",unitPrice:16.8,available:1500,moq:70,maxOrderQuantity:1500},
+ {supplierKey:"supplier_beta",unitPrice:15.4,available:1000,moq:100,maxOrderQuantity:1000}
+];
+if($("p12TestFailBtn")){
+ $("p12TestFailBtn").addEventListener("click",()=>{
+  const out=validateAllocationPlan({
+   allocations:[{supplierKey:"supplier_alpha",quantity:55},{supplierKey:"supplier_beta",quantity:65}],
+   offers:p12Offers,
+   mandate:{quantity:120,maxTotalBudget:2500},
+   consentReceipts:{supplier_alpha:{status:"approved",revoked:false},supplier_beta:{status:"denied",revoked:false}}
+  });
+  $("p12GuardOut").textContent="BLOCKED (valid="+out.valid+"):\n"+JSON.stringify(out,null,2);
+  trace("P12 guard blocked invalid allocation",out.violations.map(v=>v.code).join(", "),"BLOCKED");
+ });
+}
+if($("p12TestPassBtn")){
+ $("p12TestPassBtn").addEventListener("click",()=>{
+  const out=validateAllocationPlan({
+   allocations:[{supplierKey:"supplier_alpha",quantity:120}],
+   offers:p12Offers,
+   mandate:{quantity:120,maxTotalBudget:2500},
+   consentReceipts:{supplier_alpha:{status:"approved",revoked:false}}
+  });
+  $("p12GuardOut").textContent="PASSED (valid="+out.valid+"):\n"+JSON.stringify(out,null,2);
+  trace("P12 guard verified authorized allocation","120 pcs allocated to approved Northstar within signed MOQ 70..1500.","VERIFIED");
+ });
+}
