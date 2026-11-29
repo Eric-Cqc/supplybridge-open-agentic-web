@@ -111,3 +111,7 @@ Replace these example origins with domains actually under your control. The gene
 - `docs/COMPETITION-BASELINE.md` — historical e4a8727 competition spec baseline and optional BYOK clarification.
 - `docs/BUGFIX-2026-11-28-RUNTIME-BOOT.md` — reported action-protocol mismatch diagnosis, changes and remaining verification.
 - `docs/DEVPOST-DRAFT.md` and `docs/DEMO-SCRIPT-2MIN.md` — English materials, not submitted.
+
+## System Architecture
+
+![System Architecture](docs/architecture-diagram.png)
